@@ -1,0 +1,285 @@
+ /* CSS Variables for Brand Colors */
+        :root {
+            --brand-green: #48a868;
+            --brand-green-hover: #3e915a;
+            --text-dark: #0b1221;
+            --text-gray: #6b7280;
+            --bg-light: #f9f8f4;
+            --border-color: #e5e7eb;
+            --red-icon: #ef4444;
+            --red-bg: #fee2e2;
+        }
+
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: #ffffff;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: #fff;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            text-decoration: none;
+            color: var(--text-dark);
+        }
+
+        .logo-icon {
+            background-color: var(--brand-green);
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover { color: black; }
+
+        .btn {
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s;
+            text-decoration: none;
+        }
+
+        .btn-primary {
+            background-color: var(--brand-green);
+            color: white;
+        }
+
+        .btn-primary:hover { background-color: var(--brand-green-hover); }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(11, 18, 33, 0.8), rgba(11, 18, 33, 0.8)), 
+                        url('cropped-hands-woman-writing-book 1.png');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .badge {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span { color: var(--brand-green); }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            color: #d1d5db;
+        }
+
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 1px solid rgba(255,255,255,0.4);
+            color: white;
+        }
+
+        .btn-outline:hover { background: rgba(255,255,255,0.1); }
+
+        /* Problem Section */
+        .section-problems {
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .section-problems h2 { font-size: 2rem; margin-bottom: 10px; }
+        .subtitle { color: var(--text-gray); margin-bottom: 60px; }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            padding: 40px 25px;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+
+        .icon-box {
+            width: 50px;
+            height: 50px;
+            background: var(--red-bg);
+            color: var(--red-icon);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            margin: 0 auto 25px;
+            font-size: 1.2rem;
+        }
+
+        .card h3 { font-size: 1.1rem; margin-bottom: 12px; }
+        .card p { font-size: 0.85rem; color: var(--text-gray); }
+
+        /* Solution Section */
+        .section-solution {
+            padding: 100px 0;
+            display: flex;
+            align-items: center;
+            gap: 80px;
+        }
+
+        .solution-image {
+            flex: 1;
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* CSS-only representation of the graphic */
+        .brain-circle {
+            width: 320px;
+            height: 320px;
+            border: 2px dashed #eee;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .center-bulb {
+            width: 120px;
+            height: 120px;
+            background: white;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            z-index: 2;
+        }
+
+        .orbit-icon {
+            position: absolute;
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border: 1px solid #eee;
+        }
+
+        .solution-content { flex: 1; }
+        .label { color: var(--brand-green); text-transform: uppercase; font-weight: 700; font-size: 0.75rem; letter-spacing: 1px; margin-bottom: 15px; display: block; }
+        .solution-content h2 { font-size: 2.2rem; line-height: 1.2; margin-bottom: 25px; }
+        .solution-content p { color: var(--text-gray); margin-bottom: 30px; }
+
+        .check-list { list-style: none; }
+        .check-list li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        .check-list li::before { content: '✔'; color: var(--brand-green); font-weight: bold; }
+
+        /* CTA Section */
+        .cta-section {
+            background-color: var(--bg-light);
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .cta-section h2 { font-size: 2.2rem; margin-bottom: 15px; }
+        .cta-section p { color: var(--text-gray); margin-bottom: 35px; }
+        .no-card { display: block; margin-top: 15px; font-size: 0.75rem; color: #9ca3af; }
+
+        /* Footer */
+        footer {
+            background-color: var(--text-dark);
+            color: white;
+            padding: 80px 40px 40px;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1f2937;
+            padding-bottom: 40px;
+            margin-bottom: 40px;
+        }
+
+        .social-links { display: flex; align-items: center; gap: 20px; }
+        .social-links span { font-size: 0.75rem; color: #6b7280; text-transform: uppercase; letter-spacing: 1px; }
+        .social-links a { color: #6b7280; text-decoration: none; font-size: 1.2rem; }
+        .copyright { text-align: center; color: #4b5563; font-size: 0.8rem; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.5rem; }
+            .section-solution { flex-direction: column; text-align: center; }
+            .check-list li { justify-content: center; }
+        }
